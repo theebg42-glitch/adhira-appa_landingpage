@@ -12,10 +12,7 @@ export default function Footer() {
             className="h-9 w-auto object-contain"
             onError={(e) => { e.currentTarget.style.display = "none"; }}
           />
-          <div>
-            <p className="text-white font-semibold text-sm leading-tight">Adhira &amp; Appa Coffee</p>
-            <p className="text-white/40 text-xs">Your Gateway To Success</p>
-          </div>
+          <p className="text-white font-semibold text-sm leading-tight">Adhira &amp; Appa Coffee</p>
         </div>
 
         {/* Links */}
