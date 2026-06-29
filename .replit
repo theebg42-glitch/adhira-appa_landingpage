@@ -18,3 +18,8 @@ expertMode = true
 [postMerge]
 path = "scripts/post-merge.sh"
 timeoutMs = 20000
+
+[userenv]
+
+[userenv.shared]
+GITHUB_PAT = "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"
