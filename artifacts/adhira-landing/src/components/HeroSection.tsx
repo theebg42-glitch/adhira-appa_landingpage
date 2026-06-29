@@ -6,7 +6,7 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="relative min-h-screen overflow-hidden bg-[#1E2339]">
+    <section id="hero" className="relative min-h-screen overflow-hidden bg-[#1E2339]">
       {/* Background */}
       <div
         className="absolute inset-0"
@@ -41,7 +41,7 @@ export default function HeroSection() {
       </div>
 
       {/* Two-column layout */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-24 pb-10 sm:pt-28 min-h-screen flex items-center">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-20 pb-10 min-h-screen flex items-start">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 w-full items-center">
 
           {/* LEFT — content */}
@@ -80,11 +80,11 @@ export default function HeroSection() {
             </button>
 
             {/* Trust badges */}
-            <div className="mt-10 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4 gap-x-4 gap-y-4 text-white/50 text-xs">
+            <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-3 text-white/50 text-xs">
               {[
                 { icon: "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z", label: "FSSAI Compliant" },
                 { icon: "M22 12h-4l-3 9L9 3l-3 9H2", label: "50+ Outlets Pan-India" },
-                { icon: "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z", label: "75-Day Launch", fill: true },
+                { icon: "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z", label: "75-Day Launch Timeline", fill: true },
                 { icon: "M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z", label: "South Indian Heritage" },
               ].map((b) => (
                 <div key={b.label} className="flex items-center justify-center lg:justify-start gap-2">

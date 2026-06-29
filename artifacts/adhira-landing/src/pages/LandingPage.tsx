@@ -7,7 +7,6 @@ import WhyChooseSection from "@/components/WhyChooseSection";
 import InvestmentFormats from "@/components/InvestmentFormats";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import FAQSection from "@/components/FAQSection";
-import LeadForm from "@/components/LeadForm";
 import Footer from "@/components/Footer";
 
 export default function LandingPage() {
@@ -48,7 +47,6 @@ export default function LandingPage() {
       <InvestmentFormats />
       <TestimonialsSection />
       <FAQSection />
-      <LeadForm />
       <Footer />
     </div>
   );

@@ -97,7 +97,7 @@ export default function WhyChooseSection() {
 
         <div className="reveal text-center">
           <button
-            onClick={() => scrollTo("lead-form")}
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
             className="btn-primary px-8 py-4"
           >
             Explore the Franchise Opportunity

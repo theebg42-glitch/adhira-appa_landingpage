@@ -123,7 +123,7 @@ export default function InvestmentFormats() {
                 </div>
 
                 <button
-                  onClick={() => scrollTo("lead-form")}
+                  onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
                   className={`w-full py-3.5 text-sm font-semibold tracking-wide transition-all ${
                     plan.highlight
                       ? "bg-[#FF5100] text-white hover:bg-[#e04700]"
