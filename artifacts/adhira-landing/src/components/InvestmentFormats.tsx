@@ -53,7 +53,7 @@ export default function InvestmentFormats() {
   };
 
   return (
-    <section id="invest" className="bg-white py-14 md:py-24 px-4 sm:px-6">
+    <section id="invest" className="bg-white py-12 md:py-16 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">Investment Formats</span>
@@ -66,7 +66,7 @@ export default function InvestmentFormats() {
         <div className="reveal text-center mb-4">
           <p className="text-[#1E2339] text-xl font-semibold">One Brand. Multiple Growth Opportunities.</p>
         </div>
-        <div className="reveal text-center mb-16">
+        <div className="reveal text-center mb-8">
           <p className="text-[#1E2339]/60 text-base max-w-2xl mx-auto">
             Flexible investment models designed to match different growth ambitions — from first-time café owners to multi-unit and regional investors.
           </p>

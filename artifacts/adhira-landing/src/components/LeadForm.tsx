@@ -57,7 +57,7 @@ export default function LeadForm() {
   };
 
   return (
-    <section id="lead-form" className="bg-[#FFEEE6] py-14 md:py-24 px-4 sm:px-6">
+    <section id="lead-form" className="bg-[#FFEEE6] py-12 md:py-16 px-4 sm:px-6">
       <div className="max-w-2xl mx-auto">
         {/* Header */}
         <div className="reveal text-center mb-6">
@@ -68,7 +68,7 @@ export default function LeadForm() {
             Schedule Your Franchise Presentation
           </h2>
         </div>
-        <div className="reveal text-center mb-12">
+        <div className="reveal text-center mb-8">
           <p className="text-[#1E2339]/60 text-base">
             Fill in your details and our franchise team will reach out to guide you through the entire process.
           </p>

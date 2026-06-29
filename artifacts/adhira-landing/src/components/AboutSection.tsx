@@ -10,7 +10,7 @@ export default function AboutSection() {
   };
 
   return (
-    <section id="about" className="bg-[#1E2339] py-14 md:py-24 px-4 sm:px-6">
+    <section id="about" className="bg-[#1E2339] py-12 md:py-16 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto">
         {/* Top tag */}
         <div className="reveal text-center mb-6">
@@ -30,7 +30,7 @@ export default function AboutSection() {
           </p>
         </div>
 
-        <div className="reveal text-center mb-16">
+        <div className="reveal text-center mb-8">
           <p className="text-white/70 text-lg max-w-2xl mx-auto leading-relaxed">
             Redefining India's premium café experience through authentic South Indian coffee,
             modern café culture, and a scalable franchise ecosystem.

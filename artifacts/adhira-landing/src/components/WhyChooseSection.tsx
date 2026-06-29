@@ -65,7 +65,7 @@ export default function WhyChooseSection() {
   };
 
   return (
-    <section id="why" className="bg-[#FFEEE6] py-14 md:py-24 px-4 sm:px-6">
+    <section id="why" className="bg-[#FFEEE6] py-12 md:py-16 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">Why Choose Us</span>
@@ -75,7 +75,7 @@ export default function WhyChooseSection() {
             Why Choose Adhira &amp; Appa?
           </h2>
         </div>
-        <div className="reveal text-center mb-16">
+        <div className="reveal text-center mb-8">
           <p className="text-[#1E2339]/60 text-lg">A Brand That's Ready to Scale.</p>
         </div>
 

@@ -42,7 +42,7 @@ export default function TestimonialsSection() {
   const t = testimonials[active];
 
   return (
-    <section className="bg-[#1E2339] py-14 md:py-24 px-4 sm:px-6">
+    <section className="bg-[#1E2339] py-12 md:py-16 px-4 sm:px-6">
       <div className="max-w-5xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">Testimonials</span>
@@ -52,7 +52,7 @@ export default function TestimonialsSection() {
             Why Investors Trust Adhira &amp; Appa
           </h2>
         </div>
-        <div className="reveal text-center mb-16">
+        <div className="reveal text-center mb-8">
           <p className="text-white/50 text-lg">Hear From Our Franchise Partners</p>
         </div>
 

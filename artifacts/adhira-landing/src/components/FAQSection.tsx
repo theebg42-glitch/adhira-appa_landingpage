@@ -41,7 +41,7 @@ export default function FAQSection() {
   const toggle = (i: number) => setOpen(open === i ? null : i);
 
   return (
-    <section id="faq" className="bg-white py-14 md:py-24 px-4 sm:px-6">
+    <section id="faq" className="bg-white py-12 md:py-16 px-4 sm:px-6">
       <div className="max-w-3xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">FAQ</span>
@@ -51,7 +51,7 @@ export default function FAQSection() {
             Frequently Asked Questions
           </h2>
         </div>
-        <div className="reveal text-center mb-16">
+        <div className="reveal text-center mb-8">
           <p className="text-[#1E2339]/50 text-base">Everything you need to know before taking the next step.</p>
         </div>
 
