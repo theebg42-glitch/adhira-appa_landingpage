@@ -10,7 +10,7 @@ export default function AboutSection() {
   };
 
   return (
-    <section id="about" className="bg-[#1E2339] py-24 px-6">
+    <section id="about" className="bg-[#1E2339] py-14 md:py-24 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto">
         {/* Top tag */}
         <div className="reveal text-center mb-6">
@@ -19,7 +19,7 @@ export default function AboutSection() {
 
         {/* Heading */}
         <div className="reveal text-center mb-6">
-          <h2 className="font-recoleta text-4xl md:text-5xl text-white leading-tight">
+          <h2 className="font-recoleta text-3xl sm:text-4xl md:text-5xl text-white leading-tight">
             About Adhira &amp; Appa Coffee
           </h2>
         </div>
@@ -38,14 +38,14 @@ export default function AboutSection() {
         </div>
 
         {/* Stats grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mb-12 md:mb-16">
           {stats.map((s, i) => (
             <div
               key={i}
-              className="reveal bg-white/5 border border-white/10 p-8 text-center hover:border-[#FF5100]/40 transition-all duration-300 hover:bg-white/8"
+              className="reveal bg-white/5 border border-white/10 p-6 sm:p-8 text-center hover:border-[#FF5100]/40 transition-all duration-300 hover:bg-white/8"
               style={{ transitionDelay: `${i * 80}ms` }}
             >
-              <div className="stat-number text-5xl md:text-6xl font-bold mb-3">{s.number}</div>
+              <div className="stat-number text-4xl sm:text-5xl md:text-6xl font-bold mb-3">{s.number}</div>
               <div className="text-white font-semibold text-lg mb-2">{s.label}</div>
               <div className="text-white/50 text-sm leading-relaxed">{s.desc}</div>
             </div>

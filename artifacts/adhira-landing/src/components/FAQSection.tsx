@@ -41,13 +41,13 @@ export default function FAQSection() {
   const toggle = (i: number) => setOpen(open === i ? null : i);
 
   return (
-    <section id="faq" className="bg-white py-24 px-6">
+    <section id="faq" className="bg-white py-14 md:py-24 px-4 sm:px-6">
       <div className="max-w-3xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">FAQ</span>
         </div>
         <div className="reveal text-center mb-4">
-          <h2 className="font-recoleta text-4xl md:text-5xl text-[#1E2339] leading-tight">
+          <h2 className="font-recoleta text-3xl sm:text-4xl md:text-5xl text-[#1E2339] leading-tight">
             Frequently Asked Questions
           </h2>
         </div>

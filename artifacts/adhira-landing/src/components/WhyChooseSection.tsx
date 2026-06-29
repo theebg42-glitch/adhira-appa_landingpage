@@ -65,13 +65,13 @@ export default function WhyChooseSection() {
   };
 
   return (
-    <section id="why" className="bg-[#FFEEE6] py-24 px-6">
+    <section id="why" className="bg-[#FFEEE6] py-14 md:py-24 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">Why Choose Us</span>
         </div>
         <div className="reveal text-center mb-4">
-          <h2 className="font-recoleta text-4xl md:text-5xl text-[#1E2339] leading-tight">
+          <h2 className="font-recoleta text-3xl sm:text-4xl md:text-5xl text-[#1E2339] leading-tight">
             Why Choose Adhira &amp; Appa?
           </h2>
         </div>
@@ -79,11 +79,11 @@ export default function WhyChooseSection() {
           <p className="text-[#1E2339]/60 text-lg">A Brand That's Ready to Scale.</p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mb-12 md:mb-16">
           {features.map((f, i) => (
             <div
               key={i}
-              className="reveal bg-white p-8 border border-[#FF5100]/10 hover:border-[#FF5100]/40 transition-all duration-300 group"
+              className="reveal bg-white p-6 sm:p-8 border border-[#FF5100]/10 hover:border-[#FF5100]/40 transition-all duration-300 group"
               style={{ transitionDelay: `${i * 60}ms` }}
             >
               <div className="mb-5 w-14 h-14 bg-[#FFEEE6] flex items-center justify-center group-hover:bg-[#FF5100]/10 transition-colors">

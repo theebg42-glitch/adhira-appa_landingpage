@@ -42,13 +42,13 @@ export default function TestimonialsSection() {
   const t = testimonials[active];
 
   return (
-    <section className="bg-[#1E2339] py-24 px-6">
+    <section className="bg-[#1E2339] py-14 md:py-24 px-4 sm:px-6">
       <div className="max-w-5xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">Testimonials</span>
         </div>
         <div className="reveal text-center mb-4">
-          <h2 className="font-recoleta text-4xl md:text-5xl text-white leading-tight">
+          <h2 className="font-recoleta text-3xl sm:text-4xl md:text-5xl text-white leading-tight">
             Why Investors Trust Adhira &amp; Appa
           </h2>
         </div>
@@ -58,7 +58,7 @@ export default function TestimonialsSection() {
 
         {/* Main testimonial */}
         <div className="reveal relative">
-          <div className="bg-white/5 border border-white/10 p-8 md:p-12 text-center">
+          <div className="bg-white/5 border border-white/10 p-6 sm:p-8 md:p-12 text-center">
             {/* Large quote mark */}
             <div className="text-[#FF5100] text-8xl font-serif leading-none mb-4 opacity-40 select-none">"</div>
 
@@ -114,7 +114,7 @@ export default function TestimonialsSection() {
         </div>
 
         {/* Stacked mini cards */}
-        <div className="reveal grid grid-cols-1 sm:grid-cols-5 gap-2 mt-10">
+        <div className="reveal grid grid-cols-2 sm:grid-cols-5 gap-2 mt-8 md:mt-10">
           {testimonials.map((t2, i) => (
             <button
               key={i}

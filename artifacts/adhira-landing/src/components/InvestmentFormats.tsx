@@ -53,13 +53,13 @@ export default function InvestmentFormats() {
   };
 
   return (
-    <section id="invest" className="bg-white py-24 px-6">
+    <section id="invest" className="bg-white py-14 md:py-24 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">Investment Formats</span>
         </div>
         <div className="reveal text-center mb-4">
-          <h2 className="font-recoleta text-4xl md:text-5xl text-[#1E2339] leading-tight">
+          <h2 className="font-recoleta text-3xl sm:text-4xl md:text-5xl text-[#1E2339] leading-tight">
             Choose Your Investment Opportunity
           </h2>
         </div>
@@ -72,7 +72,7 @@ export default function InvestmentFormats() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-6 mb-10 md:mb-12">
           {plans.map((plan, i) => (
             <div
               key={i}

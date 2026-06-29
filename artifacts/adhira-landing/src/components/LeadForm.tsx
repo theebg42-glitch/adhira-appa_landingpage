@@ -57,14 +57,14 @@ export default function LeadForm() {
   };
 
   return (
-    <section id="lead-form" className="bg-[#FFEEE6] py-24 px-6">
+    <section id="lead-form" className="bg-[#FFEEE6] py-14 md:py-24 px-4 sm:px-6">
       <div className="max-w-2xl mx-auto">
         {/* Header */}
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">Get Started</span>
         </div>
         <div className="reveal text-center mb-4">
-          <h2 className="font-recoleta text-4xl md:text-5xl text-[#1E2339] leading-tight">
+          <h2 className="font-recoleta text-3xl sm:text-4xl md:text-5xl text-[#1E2339] leading-tight">
             Schedule Your Franchise Presentation
           </h2>
         </div>
@@ -106,7 +106,7 @@ export default function LeadForm() {
 
             {/* Step 1 */}
             {step === 1 && (
-              <form onSubmit={form1.handleSubmit(onStep1)} className="p-8 space-y-5">
+              <form onSubmit={form1.handleSubmit(onStep1)} className="p-5 sm:p-8 space-y-5">
                 <h3 className="font-recoleta text-2xl text-[#1E2339] mb-6">Personal Information</h3>
 
                 <div>
@@ -208,7 +208,7 @@ export default function LeadForm() {
 
             {/* Step 2 */}
             {step === 2 && (
-              <form onSubmit={form2.handleSubmit(onStep2)} className="p-8 space-y-5">
+              <form onSubmit={form2.handleSubmit(onStep2)} className="p-5 sm:p-8 space-y-5">
                 <div className="flex items-center gap-3 mb-6">
                   <button
                     type="button"
