@@ -47,7 +47,7 @@ export default function HeroSection() {
         </svg>
       </div>
 
-      <div className="relative z-10 w-full max-w-4xl mx-auto px-4 sm:px-6 text-center py-32 md:py-0">
+      <div className="relative z-10 w-full max-w-4xl mx-auto px-4 sm:px-6 text-center pt-28 pb-16 md:pt-32 md:pb-16">
         {/* Tag */}
         <div className="inline-flex items-center gap-2 bg-[#FF5100]/20 border border-[#FF5100]/40 text-[#FF5100] text-xs font-semibold tracking-widest uppercase px-4 py-2 mb-8">
           <span className="w-1.5 h-1.5 rounded-full bg-[#FF5100] animate-pulse" />
