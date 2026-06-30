@@ -6,59 +6,56 @@ export default function HeroSection() {
   };
 
   return (
-    <section id="hero" className="relative min-h-screen overflow-hidden bg-[#F5E9D2]">
-      {/* Warm parchment gradient */}
+    <section id="hero" className="relative min-h-screen overflow-hidden">
+
+      {/* Full-bleed café background image */}
+      <div className="absolute inset-0">
+        <img
+          src="/cafe-exterior.jpg"
+          alt="Adhira & Appa Coffee Café"
+          className="w-full h-full object-cover object-center"
+        />
+      </div>
+
+      {/* Directional parchment overlay: opaque on left for text, fades to transparent on right */}
       <div
         className="absolute inset-0"
         style={{
-          background: `
-            radial-gradient(ellipse 80% 60% at 50% 0%, rgba(196,153,62,0.15) 0%, transparent 60%),
-            radial-gradient(ellipse 60% 50% at 80% 80%, rgba(255,81,0,0.07) 0%, transparent 55%),
-            linear-gradient(160deg, #FAF2E0 0%, #F5E9D2 45%, #F8EFD8 100%)
-          `,
+          background:
+            "linear-gradient(105deg, rgba(245,233,210,0.99) 0%, rgba(245,233,210,0.97) 30%, rgba(245,233,210,0.88) 50%, rgba(245,233,210,0.45) 72%, rgba(245,233,210,0.08) 100%)",
         }}
       />
 
-      {/* Decorative elements */}
+      {/* Gold & warm ambient glows */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute rounded-full opacity-[0.12]"
+          style={{ width: 500, height: 500, top: "-8%", right: "-5%", background: "#C4993E", filter: "blur(90px)" }} />
         <div className="absolute rounded-full opacity-[0.08]"
-          style={{ width: 600, height: 600, top: "-10%", right: "-8%", background: "#C4993E", filter: "blur(90px)" }} />
-        <div className="absolute rounded-full opacity-[0.06]"
-          style={{ width: 400, height: 400, bottom: "5%", left: "-5%", background: "#FF5100", filter: "blur(70px)" }} />
-        <svg className="absolute inset-0 w-full h-full opacity-[0.04]" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
-              <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#1E2339" strokeWidth="0.5" />
-            </pattern>
-          </defs>
-          <rect width="100%" height="100%" fill="url(#grid)" />
-        </svg>
-        <svg className="absolute opacity-[0.10]" style={{ top: "10%", right: "5%", width: 280, height: 280 }} viewBox="0 0 320 320" fill="none">
+          style={{ width: 350, height: 350, bottom: "5%", left: "-3%", background: "#FF5100", filter: "blur(70px)" }} />
+
+        {/* Decorative gold rings */}
+        <svg className="absolute opacity-[0.15]" style={{ top: "12%", right: "8%", width: 240, height: 240 }} viewBox="0 0 320 320" fill="none">
           <circle cx="160" cy="160" r="155" stroke="#C4993E" strokeWidth="1" strokeDasharray="8 6" />
-          <circle cx="160" cy="160" r="120" stroke="#C4993E" strokeWidth="0.5" />
-        </svg>
-        <svg className="absolute opacity-[0.07]" style={{ bottom: "8%", left: "3%", width: 180, height: 180 }} viewBox="0 0 220 220" fill="none">
-          <circle cx="110" cy="110" r="105" stroke="#C4993E" strokeWidth="1" strokeDasharray="6 5" />
+          <circle cx="160" cy="160" r="115" stroke="#C4993E" strokeWidth="0.5" />
         </svg>
       </div>
 
-      {/* Two-column layout */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-20 pb-10 min-h-screen flex items-start">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 w-full items-center">
+      {/* Content grid */}
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-20 pb-10 min-h-screen flex items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 w-full">
 
-          {/* LEFT — content */}
-          <div className="text-center lg:text-left">
+          {/* LEFT — copy */}
+          <div className="text-center lg:text-left flex flex-col justify-center">
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 bg-[#FF5100]/10 border border-[#FF5100]/30 text-[#FF5100] text-xs font-semibold tracking-widest uppercase px-4 py-2 mb-6">
+            <div className="inline-flex items-center gap-2 bg-[#FF5100]/10 border border-[#FF5100]/40 text-[#FF5100] text-xs font-semibold tracking-widest uppercase px-4 py-2 mb-7 self-center lg:self-start">
               <span className="w-1.5 h-1.5 rounded-full bg-[#FF5100] animate-pulse" />
               Franchise Investment Opportunity
             </div>
 
             {/* Headline */}
-            <h1 className="font-recoleta text-4xl sm:text-5xl md:text-6xl text-[#1E2339] leading-[1.1] mb-5">
-              Built for Growth.
-              <br />
-              <span className="text-[#FF5100]">Designed for Investors.</span>
+            <h1 className="font-recoleta text-4xl sm:text-5xl md:text-[3.5rem] text-[#1E2339] leading-[1.08] mb-5">
+              Built for Growth.<br />
+              <span className="text-[#FF5100]">Designed for&nbsp;Investors.</span>
             </h1>
 
             {/* Sub */}
@@ -74,12 +71,17 @@ export default function HeroSection() {
             </p>
 
             {/* CTA */}
-            <button
-              onClick={() => scrollTo("invest")}
-              className="border-2 border-[#1E2339] text-[#1E2339] font-semibold text-sm sm:text-base px-6 sm:px-8 py-4 inline-flex items-center gap-2 hover:bg-[#1E2339] hover:text-white transition-all"
-            >
-              View Investment Plans
-            </button>
+            <div className="self-center lg:self-start">
+              <button
+                onClick={() => scrollTo("invest")}
+                className="border-2 border-[#1E2339] text-[#1E2339] font-semibold text-sm sm:text-base px-8 py-4 inline-flex items-center gap-2 hover:bg-[#1E2339] hover:text-white transition-all duration-300"
+              >
+                View Investment Plans
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
 
             {/* Trust badges */}
             <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-3 text-[#1E2339]/55 text-xs">
@@ -99,8 +101,8 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* RIGHT — form (dark card on light bg) */}
-          <div className="w-full max-w-md mx-auto lg:mx-0 lg:ml-auto">
+          {/* RIGHT — form floats above the café image */}
+          <div className="w-full max-w-md mx-auto lg:mx-0 lg:ml-auto flex flex-col justify-center">
             <div className="mb-4 text-center lg:text-left">
               <p className="text-[#1E2339] text-sm font-semibold uppercase tracking-widest">Schedule Your Franchise Presentation</p>
               <p className="text-[#1E2339]/50 text-xs mt-1">Fill in your details — our team will reach out within 24 hours</p>
@@ -112,7 +114,7 @@ export default function HeroSection() {
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-[#1E2339]/30 flex flex-col items-center gap-1 animate-bounce">
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-[#1E2339]/35 flex flex-col items-center gap-1 animate-bounce">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M12 5v14M5 12l7 7 7-7" />
         </svg>

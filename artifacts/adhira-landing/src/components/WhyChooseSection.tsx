@@ -60,13 +60,20 @@ const features = [
 ];
 
 export default function WhyChooseSection() {
-  const scrollTo = (id: string) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-  };
-
   return (
-    <section id="why" className="bg-[#F5E9D2] py-12 md:py-16 px-4 sm:px-6">
-      <div className="max-w-6xl mx-auto">
+    <section id="why" className="relative bg-[#F5E9D2] py-12 md:py-16 px-4 sm:px-6 overflow-hidden">
+
+      {/* Subtle coffee bean watermark in background */}
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1400&q=60"
+          alt=""
+          className="w-full h-full object-cover opacity-[0.06] scale-110"
+          loading="lazy"
+        />
+      </div>
+
+      <div className="relative z-10 max-w-6xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">Why Choose Us</span>
         </div>
@@ -75,7 +82,7 @@ export default function WhyChooseSection() {
             Why Choose Adhira &amp; Appa?
           </h2>
         </div>
-        <div className="reveal text-center mb-8">
+        <div className="reveal text-center mb-10">
           <p className="text-[#1E2339]/60 text-lg">A Brand That's Ready to Scale.</p>
         </div>
 
@@ -83,7 +90,7 @@ export default function WhyChooseSection() {
           {features.map((f, i) => (
             <div
               key={i}
-              className="reveal bg-[#FAF4E8] p-6 sm:p-8 border border-[#C4993E]/20 hover:border-[#C4993E]/50 transition-all duration-300 group"
+              className="reveal bg-[#FAF4E8]/90 backdrop-blur-sm p-6 sm:p-8 border border-[#C4993E]/20 hover:border-[#C4993E]/50 hover:shadow-lg transition-all duration-300 group"
               style={{ transitionDelay: `${i * 60}ms` }}
             >
               <div className="mb-5 w-14 h-14 bg-[#EDE0C4] flex items-center justify-center group-hover:bg-[#C4993E]/20 transition-colors">
