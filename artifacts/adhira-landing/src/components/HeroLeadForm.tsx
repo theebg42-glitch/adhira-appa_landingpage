@@ -57,7 +57,7 @@ export default function HeroLeadForm() {
 
   if (submitted) {
     return (
-      <div className="bg-white/5 border border-white/10 p-8 text-center">
+      <div className="bg-[#1E2339] border border-[#C4993E]/20 p-8 text-center">
         <div className="w-14 h-14 bg-[#FF5100]/20 flex items-center justify-center mx-auto mb-4">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF5100" strokeWidth="2.5">
             <polyline points="20 6 9 17 4 12" />
@@ -81,7 +81,7 @@ export default function HeroLeadForm() {
   }
 
   return (
-    <div className="bg-white/5 border border-white/10 backdrop-blur-sm">
+    <div className="bg-[#1E2339] border border-[#C4993E]/20">
       {/* Step bar */}
       <div className="bg-[#FF5100]/10 border-b border-white/10 px-5 py-3 flex items-center justify-between">
         <span className="text-white text-sm font-semibold">

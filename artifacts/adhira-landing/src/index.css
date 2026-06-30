@@ -188,8 +188,8 @@
   font-family: 'Recoleta', Georgia, serif;
 }
 
-.font-cormorant {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+.font-playfair {
+  font-family: 'Playfair Display', Georgia, serif;
 }
 
 .brand-orange {
@@ -359,16 +359,16 @@
 
 /* Stat number */
 .stat-number {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-weight: 700;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 800;
   letter-spacing: -0.02em;
   color: #C4993E;
 }
 
 /* Investment amount */
 .invest-amount {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-weight: 700;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 800;
   letter-spacing: -0.02em;
 }
 
