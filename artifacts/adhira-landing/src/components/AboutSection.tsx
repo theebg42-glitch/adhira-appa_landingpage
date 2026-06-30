@@ -45,7 +45,7 @@ export default function AboutSection() {
               className="reveal bg-white/5 border border-white/10 p-6 sm:p-8 text-center hover:border-[#FF5100]/40 transition-all duration-300 hover:bg-white/8"
               style={{ transitionDelay: `${i * 80}ms` }}
             >
-              <div className="stat-number text-4xl sm:text-5xl md:text-6xl font-bold mb-3">{s.number}</div>
+              <div className="stat-number text-5xl sm:text-6xl md:text-7xl mb-3">{s.number}</div>
               <div className="text-white font-semibold text-lg mb-2">{s.label}</div>
               <div className="text-white/50 text-sm leading-relaxed">{s.desc}</div>
             </div>
@@ -55,7 +55,7 @@ export default function AboutSection() {
         {/* Visual divider */}
         <div className="reveal flex items-center gap-4 mb-10 max-w-md mx-auto">
           <div className="flex-1 h-px bg-white/10" />
-          <div className="text-[#FF5100] text-lg">✦</div>
+          <div className="text-[#C4993E] text-lg">✦</div>
           <div className="flex-1 h-px bg-white/10" />
         </div>
 

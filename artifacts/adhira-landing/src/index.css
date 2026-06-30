@@ -188,6 +188,10 @@
   font-family: 'Recoleta', Georgia, serif;
 }
 
+.font-cormorant {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
 .brand-orange {
   color: #FF5100;
 }
@@ -355,8 +359,17 @@
 
 /* Stat number */
 .stat-number {
-  font-family: 'Recoleta', Georgia, serif;
-  color: #FF5100;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #C4993E;
+}
+
+/* Investment amount */
+.invest-amount {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 /* Divider ornament */

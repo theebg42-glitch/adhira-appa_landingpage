@@ -53,7 +53,7 @@ export default function InvestmentFormats() {
   };
 
   return (
-    <section id="invest" className="bg-white py-12 md:py-16 px-4 sm:px-6">
+    <section id="invest" className="bg-[#F5E9D2] py-12 md:py-16 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">Investment Formats</span>
@@ -78,8 +78,8 @@ export default function InvestmentFormats() {
               key={i}
               className={`reveal investment-card relative flex flex-col border-2 ${
                 plan.highlight
-                  ? "border-[#FF5100] bg-[#1E2339]"
-                  : "border-[#1E2339]/10 bg-white"
+                  ? "border-[#C4993E] bg-[#1E2339]"
+                  : "border-[#C4993E]/30 bg-[#FAF4E8]"
               }`}
               style={{ transitionDelay: `${i * 80}ms` }}
             >
@@ -97,7 +97,7 @@ export default function InvestmentFormats() {
                 </p>
                 <h3 className="font-recoleta text-2xl mb-1">{plan.name}</h3>
                 <div className="mt-6 mb-2">
-                  <span className="text-4xl font-bold font-recoleta">{plan.investment}</span>
+                  <span className={`invest-amount text-4xl sm:text-5xl ${plan.highlight ? "text-[#C4993E]" : "text-[#1E2339]"}`}>{plan.investment}</span>
                 </div>
                 <p className={`text-sm font-medium mb-8 ${plan.highlight ? "text-[#FF5100]" : "text-[#FF5100]"}`}>
                   {plan.returns}

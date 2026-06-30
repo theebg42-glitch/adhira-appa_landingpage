@@ -65,7 +65,7 @@ export default function WhyChooseSection() {
   };
 
   return (
-    <section id="why" className="bg-[#FFEEE6] py-12 md:py-16 px-4 sm:px-6">
+    <section id="why" className="bg-[#F5E9D2] py-12 md:py-16 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">Why Choose Us</span>
@@ -83,10 +83,10 @@ export default function WhyChooseSection() {
           {features.map((f, i) => (
             <div
               key={i}
-              className="reveal bg-white p-6 sm:p-8 border border-[#FF5100]/10 hover:border-[#FF5100]/40 transition-all duration-300 group"
+              className="reveal bg-[#FAF4E8] p-6 sm:p-8 border border-[#C4993E]/20 hover:border-[#C4993E]/50 transition-all duration-300 group"
               style={{ transitionDelay: `${i * 60}ms` }}
             >
-              <div className="mb-5 w-14 h-14 bg-[#FFEEE6] flex items-center justify-center group-hover:bg-[#FF5100]/10 transition-colors">
+              <div className="mb-5 w-14 h-14 bg-[#EDE0C4] flex items-center justify-center group-hover:bg-[#C4993E]/20 transition-colors">
                 {f.icon}
               </div>
               <h3 className="font-recoleta text-xl text-[#1E2339] mb-3">{f.title}</h3>
