@@ -41,8 +41,17 @@ export default function FAQSection() {
   const toggle = (i: number) => setOpen(open === i ? null : i);
 
   return (
-    <section id="faq" className="bg-[#F5E9D2] py-12 md:py-16 px-4 sm:px-6">
-      <div className="max-w-3xl mx-auto">
+    <section id="faq" className="relative bg-[#F5E9D2] py-12 md:py-16 px-4 sm:px-6 overflow-hidden">
+      {/* Subtle coffee watermark */}
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1400&q=60"
+          alt=""
+          className="w-full h-full object-cover opacity-[0.05] scale-110"
+          loading="lazy"
+        />
+      </div>
+      <div className="relative z-10 max-w-3xl mx-auto">
         <div className="reveal text-center mb-6">
           <span className="text-[#FF5100] text-xs font-semibold tracking-widest uppercase">FAQ</span>
         </div>

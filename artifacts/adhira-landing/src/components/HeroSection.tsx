@@ -26,6 +26,10 @@ export default function HeroSection() {
         }}
       />
 
+      {/* Top gradient so navbar text stays readable over the image */}
+      <div className="absolute inset-x-0 top-0 h-28 pointer-events-none"
+        style={{ background: "linear-gradient(to bottom, rgba(245,233,210,0.85) 0%, rgba(245,233,210,0) 100%)" }} />
+
       {/* Gold & warm ambient glows */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute rounded-full opacity-[0.12]"
