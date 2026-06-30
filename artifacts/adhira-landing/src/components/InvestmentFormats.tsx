@@ -97,7 +97,16 @@ export default function InvestmentFormats() {
                 </p>
                 <h3 className="font-recoleta text-2xl mb-1">{plan.name}</h3>
                 <div className="mt-6 mb-2">
-                  <span className={`invest-amount text-4xl sm:text-5xl ${plan.highlight ? "text-[#C4993E]" : "text-[#1E2339]"}`}>{plan.investment}</span>
+                  <span
+                    style={{
+                      fontFamily: "'Playfair Display', Georgia, serif",
+                      fontWeight: 800,
+                      fontSize: "clamp(2.25rem, 4vw, 3rem)",
+                      letterSpacing: "-0.02em",
+                      color: plan.highlight ? "#C4993E" : "#1E2339",
+                      lineHeight: 1,
+                    }}
+                  >{plan.investment}</span>
                 </div>
                 <p className={`text-sm font-medium mb-8 ${plan.highlight ? "text-[#FF5100]" : "text-[#FF5100]"}`}>
                   {plan.returns}

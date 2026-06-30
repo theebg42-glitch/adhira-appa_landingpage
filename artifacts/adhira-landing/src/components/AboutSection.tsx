@@ -45,7 +45,17 @@ export default function AboutSection() {
               className="reveal bg-white/5 border border-white/10 p-6 sm:p-8 text-center hover:border-[#FF5100]/40 transition-all duration-300 hover:bg-white/8"
               style={{ transitionDelay: `${i * 80}ms` }}
             >
-              <div className="stat-number text-5xl sm:text-6xl md:text-7xl mb-3">{s.number}</div>
+              <div
+                className="mb-3"
+                style={{
+                  fontFamily: "'Playfair Display', Georgia, serif",
+                  fontWeight: 800,
+                  fontSize: "clamp(3rem, 6vw, 5rem)",
+                  letterSpacing: "-0.02em",
+                  color: "#C4993E",
+                  lineHeight: 1,
+                }}
+              >{s.number}</div>
               <div className="text-white font-semibold text-lg mb-2">{s.label}</div>
               <div className="text-white/50 text-sm leading-relaxed">{s.desc}</div>
             </div>
